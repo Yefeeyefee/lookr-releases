@@ -1,15 +1,15 @@
 <?xml version="1.0" standalone="yes"?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
-        <title>Lookr</title>
+        <title>Joko</title>
         <item>
-            <title>1.0.13</title>
-            <pubDate>Wed, 26 Aug 2026 11:04:24 +0800</pubDate>
-            <sparkle:version>1.0.13</sparkle:version>
-            <sparkle:shortVersionString>1.0.13</sparkle:shortVersionString>
+            <title>1.0.25</title>
+            <pubDate>Mon, 30 Nov 2026 10:42:56 +0800</pubDate>
+            <sparkle:version>1.0.25</sparkle:version>
+            <sparkle:shortVersionString>1.0.25</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/Yefeeyefee/lookr-releases/releases/download/v1.0.13/Lookr-1.0.13.zip" length="3680185" type="application/octet-stream" sparkle:edSignature="dYO9Ud6X+YdTtVqICIdQFC9GLTqNSK4O9m9kMHYRjehXz7ekdFd1FTcvwf7nP6yPXtwHR4SLVuav8VcrnrMfBg=="/>
+            <enclosure url="https://github.com/Yefeeyefee/lookr-releases/releases/download/v1.0.25/Joko-1.0.25.zip" length="5493430" type="application/octet-stream" sparkle:edSignature="O7rPRdF281LAvFLD/GaQ7Z8v5Fhh0/S8GnaNWw8OasiVdSeeseAyyjpif3EmdcudgFxJ5WA4chPLHKJfSOw8Cw=="/>
         </item>
     </channel>
 </rss>
